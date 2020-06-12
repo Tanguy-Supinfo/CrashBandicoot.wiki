@@ -1,5 +1,3 @@
-![](https://psmedia.playstation.com/is/image/psmedia/crash-bandicoot-n-sane-trilogy-character-two-column-03-ps4-eu-05jul17?$TwoColumn_Image$)
-
 # Langage & technologie
 
 L’intégralité du jeu ainsi que du launcher et du driver ont été développé en Java. 
@@ -18,3 +16,5 @@ LWJGL est une bibliothèque Java qui permet un accès multiplateforme aux API na
 LWJGL est une technologie habilitante et fournit un accès de bas niveau. Il ne s'agit pas d'un cadre et ne fournit pas d'utilitaires de plus haut niveau que ce que les bibliothèques natives exposent. Les programmeurs débutants sont donc encouragés à essayer l'un des cadres ou moteurs de jeu qui utilisent LWJGL, avant de travailler directement avec la bibliothèque.
 
 Nous utilisons aussi Slick 2D qui nous permet de rendre du texte à l'écran avec des typographies personnalisé.
+
+![](https://psmedia.playstation.com/is/image/psmedia/crash-bandicoot-n-sane-trilogy-character-two-column-03-ps4-eu-05jul17?$TwoColumn_Image$)
