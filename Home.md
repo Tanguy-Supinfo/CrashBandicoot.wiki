@@ -1,4 +1,4 @@
-Bienvenue sur le wiki Crash Bandicoot !
+# Bienvenue sur le wiki Crash Bandicoot !
 
 ## # - [Le projet](projet)
 ## # - [Téléchargement](téléchargement)
